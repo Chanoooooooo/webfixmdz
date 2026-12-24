@@ -1,0 +1,14 @@
+FixMDZ: puesta en marcha
+
+0) Antes de nada, en la app vieja: Configuración > Exportar JSON.
+1) supabase.com: crear proyecto. SQL Editor > pegar supabase.sql > Run.
+2) Authentication > Users > Add user: tu email y una contraseña larga (marcar Auto Confirm).
+   En los ajustes de Sign In / Providers, desactivar "Allow new users to sign up".
+3) Subir TODA la carpeta (descomprimida) a un hosting con https, por ejemplo Netlify Drop (app.netlify.com/drop).
+4) Abrir la dirección en la PC. Configuración > Importar JSON (la copia del paso 0).
+5) Configuración > Nube: pegar Project URL y clave publishable (o anon). NUNCA la secret ni la service_role. Conectar e ingresar.
+6) Instalar: en Chrome/Edge, icono "Instalar" de la barra de direcciones; en Android, menú > Instalar app;
+   en iPhone, Safari > Compartir > Agregar a inicio.
+7) En el celular: repetir el paso 5 (no importar el JSON).
+
+Sin internet podés ver y editar órdenes; para crear una nueva hace falta conexión (así no se repiten números).
